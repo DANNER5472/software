@@ -1,0 +1,432 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================
+   TEMA OSCURO PROFESIONAL - FÁBRICA MKT
+   ===================================================== */
+
+/* Fondo oscuro con gradiente morado sutil */
+body {
+  background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 100%) !important;
+  min-height: 100vh !important;
+  color: #E2E8F0 !important;
+}
+
+/* Tarjetas oscuras con borde morado */
+.bg-white {
+  background: rgba(30, 41, 59, 0.95) !important;
+  border: 1px solid rgba(124, 58, 237, 0.2) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 0 20px rgba(124, 58, 237, 0.1) !important;
+  transition: all 0.3s ease !important;
+  border-radius: 16px !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.bg-white:hover {
+  background: rgba(30, 41, 59, 1) !important;
+  border-color: rgba(124, 58, 237, 0.5) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 0 40px rgba(124, 58, 237, 0.3) !important;
+  transform: translateY(-4px) !important;
+}
+
+/* Texto claro en tarjetas */
+.text-gray-800,
+.text-gray-900 {
+  color: #F1F5F9 !important;
+}
+
+.text-gray-700 {
+  color: #E2E8F0 !important;
+}
+
+.text-gray-600 {
+  color: #CBD5E1 !important;
+}
+
+.text-gray-500 {
+  color: #94A3B8 !important;
+}
+
+/* Tarjetas de estadísticas con efecto glass y glow */
+.bg-gradient-to-br {
+  background: rgba(30, 41, 59, 0.8) !important;
+  border: 1px solid rgba(124, 58, 237, 0.3) !important;
+  backdrop-filter: blur(20px) !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 0 30px rgba(124, 58, 237, 0.2) !important;
+}
+
+.bg-gradient-to-br:hover {
+  transform: scale(1.05) translateY(-5px) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 0 60px rgba(124, 58, 237, 0.5) !important;
+  border-color: rgba(124, 58, 237, 0.6) !important;
+}
+
+/* Colores específicos de tarjetas estadísticas */
+.from-blue-500.to-blue-600 {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.9) 0%, rgba(109, 40, 217, 0.9) 100%) !important;
+}
+
+.from-green-500.to-green-600 {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%) !important;
+}
+
+.from-orange-500.to-orange-600 {
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.9) 0%, rgba(234, 88, 12, 0.9) 100%) !important;
+}
+
+.from-purple-500.to-purple-600 {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.9) 0%, rgba(147, 51, 234, 0.9) 100%) !important;
+}
+
+.from-red-500.to-red-600 {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.9) 0%, rgba(220, 38, 38, 0.9) 100%) !important;
+}
+
+/* Botones oscuros con glow morado */
+button {
+  transition: all 0.3s ease !important;
+}
+
+button:hover {
+  transform: translateY(-2px) !important;
+  filter: brightness(1.2) !important;
+}
+
+button:active {
+  transform: translateY(0) !important;
+}
+
+/* Botones principales morados con efecto neón */
+.bg-blue-600,
+.from-blue-600,
+.to-blue-700 {
+  background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 100%) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 0 20px rgba(124, 58, 237, 0.4) !important;
+}
+
+.bg-blue-600:hover,
+.hover\:bg-blue-700:hover {
+  background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%) !important;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.4), 0 0 40px rgba(124, 58, 237, 0.8) !important;
+}
+
+/* Botón rojo (Salir) */
+.bg-red-600 {
+  background: linear-gradient(135deg, #DC2626 0%, #B91C1C 100%) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 0 20px rgba(220, 38, 38, 0.4) !important;
+}
+
+.bg-red-600:hover {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%) !important;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.4), 0 0 40px rgba(220, 38, 38, 0.8) !important;
+}
+
+/* Headers con gradiente oscuro y glow */
+.bg-gradient-to-r {
+  background: linear-gradient(90deg, rgba(124, 58, 237, 0.95) 0%, rgba(109, 40, 217, 0.95) 100%) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 0 30px rgba(124, 58, 237, 0.3) !important;
+  backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.3) !important;
+}
+
+/* Inputs y selects oscuros */
+input,
+textarea,
+select {
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid rgba(124, 58, 237, 0.3) !important;
+  color: #E2E8F0 !important;
+  transition: all 0.3s ease !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748B !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.3), 0 0 20px rgba(124, 58, 237, 0.2) !important;
+}
+
+/* Fondos grises → oscuros */
+.bg-gray-50,
+.bg-gray-100 {
+  background: rgba(15, 23, 42, 0.5) !important;
+}
+
+.bg-gray-200 {
+  background: rgba(30, 41, 59, 0.8) !important;
+}
+
+/* Bordes oscuros */
+.border-gray-200,
+.border-gray-300 {
+  border-color: rgba(124, 58, 237, 0.2) !important;
+}
+
+/* Tablas con hover morado */
+tbody tr {
+  background: rgba(15, 23, 42, 0.3) !important;
+  transition: all 0.2s ease !important;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.1) !important;
+}
+
+tbody tr:hover {
+  background: rgba(124, 58, 237, 0.15) !important;
+  box-shadow: 0 2px 4px rgba(124, 58, 237, 0.3) !important;
+  transform: scale(1.01) !important;
+}
+
+thead {
+  background: rgba(30, 41, 59, 0.8) !important;
+  border-bottom: 2px solid rgba(124, 58, 237, 0.3) !important;
+}
+
+/* Scrollbar morada neón */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7C3AED, #8B5CF6);
+  border-radius: 10px;
+  border: 2px solid #0F172A;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8B5CF6, #A78BFA);
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.8);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #7C3AED #0F172A;
+}
+
+/* Badges oscuros con glow */
+.bg-green-100,
+.bg-yellow-100,
+.bg-red-100,
+.bg-blue-100,
+.bg-purple-100 {
+  background: rgba(30, 41, 59, 0.8) !important;
+  border: 1px solid !important;
+}
+
+.bg-green-100 {
+  border-color: rgba(16, 185, 129, 0.5) !important;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.3) !important;
+}
+
+.bg-yellow-100 {
+  border-color: rgba(245, 158, 11, 0.5) !important;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.3) !important;
+}
+
+.bg-red-100 {
+  border-color: rgba(239, 68, 68, 0.5) !important;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.3) !important;
+}
+
+.bg-blue-100 {
+  border-color: rgba(124, 58, 237, 0.5) !important;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.3) !important;
+}
+
+.bg-purple-100 {
+  border-color: rgba(168, 85, 247, 0.5) !important;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.3) !important;
+}
+
+/* Textos de badges claros */
+.text-green-800,
+.text-yellow-800,
+.text-red-800,
+.text-blue-800,
+.text-purple-800 {
+  color: #F1F5F9 !important;
+  font-weight: 600 !important;
+}
+
+/* Modales oscuros con backdrop blur */
+[class*="modal"],
+[class*="Modal"] {
+  animation: fadeIn 0.3s ease-out !important;
+}
+
+.fixed.inset-0.bg-black {
+  background: rgba(0, 0, 0, 0.8) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(124, 58, 237, 0.6);
+  }
+}
+
+/* Aplicar fade-in */
+main,
+.dashboard,
+[class*="Dashboard"] {
+  animation: fadeIn 0.5s ease-out !important;
+}
+
+/* Efecto glow en títulos principales */
+h1,
+h2 {
+  text-shadow: 0 0 20px rgba(124, 58, 237, 0.5) !important;
+}
+
+/* Enlaces con hover morado */
+a {
+  transition: all 0.2s ease !important;
+}
+
+a:hover {
+  color: #A78BFA !important;
+  text-shadow: 0 0 10px rgba(124, 58, 237, 0.5) !important;
+}
+
+/* Iconos con glow */
+svg {
+  transition: all 0.2s ease !important;
+  filter: drop-shadow(0 0 2px rgba(124, 58, 237, 0.3));
+}
+
+button:hover svg {
+  transform: scale(1.1) !important;
+  filter: drop-shadow(0 0 8px rgba(124, 58, 237, 0.6)) !important;
+}
+
+/* Separadores con gradiente morado */
+hr,
+.border-t,
+.border-b {
+  border-color: rgba(124, 58, 237, 0.3) !important;
+  box-shadow: 0 1px 2px rgba(124, 58, 237, 0.2) !important;
+}
+
+/* Focus visible con glow morado */
+*:focus-visible {
+  outline: 2px solid #7C3AED !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.5) !important;
+}
+
+/* Loading spinners morados con glow */
+.animate-spin {
+  border-color: #7C3AED transparent #7C3AED transparent !important;
+  filter: drop-shadow(0 0 10px rgba(124, 58, 237, 0.5));
+}
+
+/* Skeleton loaders oscuros */
+.animate-pulse,
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(30, 41, 59, 0.5) 0%,
+    rgba(51, 65, 85, 0.5) 50%,
+    rgba(30, 41, 59, 0.5) 100%
+  ) !important;
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .bg-white:hover {
+    transform: none !important;
+  }
+
+  .bg-gradient-to-br:hover {
+    transform: scale(1.02) !important;
+  }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Efecto de partículas de fondo (opcional) */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(124, 58, 237, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(109, 40, 217, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(91, 33, 182, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
